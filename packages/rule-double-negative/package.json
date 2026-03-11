@@ -1,0 +1,7 @@
+{
+  "name": "textlint-rule-strunk-double-negative",
+  "version": "0.8.0",
+  "description": "Strunk-style rule (double-negative)",
+  "main": "src/index.js",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-16-vague-words",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 16 \u2014 Prefer the specific to the general (vague/weasel words heuristic)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}

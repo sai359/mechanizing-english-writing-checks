@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-10-active-voice",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 10 \u2014 Prefer active voice (passive heuristic)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-04-comma-conjunction",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 4 \u2014 Comma before coordinating conjunction (heuristic)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}

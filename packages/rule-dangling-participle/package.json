@@ -1,0 +1,16 @@
+{
+  "name": "textlint-rule-strunk-dangling-participle",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "keywords": [
+    "textlint",
+    "textlint-rule",
+    "strunk"
+  ],
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared",
+    "textlint-rule-strunk-shared-nlp": "file:../shared-nlp"
+  },
+  "description": "Strunk hard rule: dangling participles (baseline + NLP candidate)."
+}

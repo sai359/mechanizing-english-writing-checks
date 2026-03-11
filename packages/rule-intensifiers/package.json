@@ -1,0 +1,7 @@
+{
+  "name": "textlint-rule-strunk-intensifiers",
+  "version": "0.8.0",
+  "description": "Strunk-style rule (intensifiers)",
+  "main": "src/index.js",
+  "license": "MIT"
+}

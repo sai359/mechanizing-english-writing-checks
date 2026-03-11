@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-14-loose-sentences",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 14 \u2014 Avoid loose sentences (heuristic)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}

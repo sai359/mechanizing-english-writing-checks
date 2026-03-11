@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-01-possessive-s",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 1 \u2014 Use \u2019s for singular possessives (conservative heuristic)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}

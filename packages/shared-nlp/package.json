@@ -1,0 +1,7 @@
+{
+  "name": "textlint-rule-strunk-shared-nlp",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "dependencies": {}
+}

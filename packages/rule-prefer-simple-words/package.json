@@ -1,0 +1,7 @@
+{
+  "name": "textlint-rule-strunk-prefer-simple-words",
+  "version": "0.8.0",
+  "description": "Strunk-style rule (prefer-simple-words)",
+  "main": "src/index.js",
+  "license": "MIT"
+}

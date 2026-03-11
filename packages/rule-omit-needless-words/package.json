@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-13-omit-needless-words",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 13 \u2014 Omit needless words (phrase list)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}

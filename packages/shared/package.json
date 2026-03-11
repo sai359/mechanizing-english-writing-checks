@@ -1,0 +1,6 @@
+{
+  "name": "textlint-rule-strunk-shared",
+  "version": "0.8.0",
+  "main": "src/text.js",
+  "license": "MIT"
+}

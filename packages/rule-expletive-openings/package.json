@@ -1,0 +1,7 @@
+{
+  "name": "textlint-rule-strunk-expletive-openings",
+  "version": "0.8.0",
+  "description": "Strunk-style rule (expletive-openings)",
+  "main": "src/index.js",
+  "license": "MIT"
+}

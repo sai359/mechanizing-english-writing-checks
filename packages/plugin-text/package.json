@@ -1,0 +1,9 @@
+{
+  "name": "textlint-plugin-text",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@textlint/text-to-ast": "^15.5.2"
+  }
+}

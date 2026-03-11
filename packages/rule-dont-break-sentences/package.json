@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-19-dont-break-sentences",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 19 \u2014 Do not break sentences in two (heuristic)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}

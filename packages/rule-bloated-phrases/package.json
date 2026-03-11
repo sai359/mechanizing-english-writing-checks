@@ -1,0 +1,7 @@
+{
+  "name": "textlint-rule-strunk-bloated-phrases",
+  "version": "0.8.0",
+  "description": "Strunk-style rule (bloated-phrases)",
+  "main": "src/index.js",
+  "license": "MIT"
+}

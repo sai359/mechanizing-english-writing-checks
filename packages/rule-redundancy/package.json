@@ -1,0 +1,7 @@
+{
+  "name": "textlint-rule-strunk-redundancy",
+  "version": "0.8.0",
+  "description": "Strunk-style rule (redundancy)",
+  "main": "src/index.js",
+  "license": "MIT"
+}

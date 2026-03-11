@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-20-keep-related-words-together",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 20 \u2014 Keep related words together (Only-placement heuristic)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}

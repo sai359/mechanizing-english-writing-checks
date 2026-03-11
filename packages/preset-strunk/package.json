@@ -1,0 +1,29 @@
+{
+  "name": "textlint-rule-preset-strunk",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Preset that bundles 10 Strunk-style textlint rules",
+  "dependencies": {
+    "textlint-rule-strunk-possessive-s": "file:../rule-possessive-s",
+    "textlint-rule-strunk-comma-conjunction": "file:../rule-comma-conjunction",
+    "textlint-rule-strunk-one-of-singular-verb": "file:../rule-one-of-singular-verb",
+    "textlint-rule-strunk-active-voice": "file:../rule-active-voice",
+    "textlint-rule-strunk-omit-needless-words": "file:../rule-omit-needless-words",
+    "textlint-rule-strunk-loose-sentences": "file:../rule-loose-sentences",
+    "textlint-rule-strunk-vague-words": "file:../rule-vague-words",
+    "textlint-rule-strunk-dont-break-sentences": "file:../rule-dont-break-sentences",
+    "textlint-rule-strunk-keep-related-words-together": "file:../rule-keep-related-words-together",
+    "textlint-rule-strunk-consistent-tense": "file:../rule-consistent-tense",
+    "textlint-rule-strunk-subject-verb-agreement": "file:../rule-subject-verb-agreement",
+    "textlint-rule-strunk-dangling-participle": "file:../rule-dangling-participle",
+    "textlint-rule-strunk-passive-voice-advanced": "file:../rule-passive-voice-advanced",
+    "textlint-rule-strunk-which-that": "file:../rule-which-that",
+    "textlint-rule-strunk-prefer-simple-words": "file:../rule-prefer-simple-words",
+    "textlint-rule-strunk-expletive-openings": "file:../rule-expletive-openings",
+    "textlint-rule-strunk-double-negative": "file:../rule-double-negative",
+    "textlint-rule-strunk-intensifiers": "file:../rule-intensifiers",
+    "textlint-rule-strunk-redundancy": "file:../rule-redundancy",
+    "textlint-rule-strunk-bloated-phrases": "file:../rule-bloated-phrases"
+  }
+}

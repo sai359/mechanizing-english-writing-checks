@@ -1,0 +1,10 @@
+{
+  "name": "textlint-rule-strunk-09-one-of-singular-verb",
+  "version": "0.8.0",
+  "main": "src/index.js",
+  "license": "MIT",
+  "description": "Strunk Rule 9 \u2014 After 'one of', verb usually singular (heuristic with FP guard)",
+  "dependencies": {
+    "textlint-rule-strunk-shared": "file:../shared"
+  }
+}
